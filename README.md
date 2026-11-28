@@ -4,6 +4,8 @@ By Retch
 
 Take a Final Fantasy V-style job system through the original Final Fantasy I PSP campaign. Crystal Encore gives all four characters independent job progression and lets you run duplicate jobs. This is the v0.90 playable beta.
 
+I hope Crystal Encore inspires you to try some new challenge runs. Mime / Mime / Mime / Mime, anyone?
+
 [Download the v0.90 Beta ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v0.90/Final_Fantasy_I_Crystal_Encore_v0.90_USA_FW3.03_A3D9CF51.zip) · [Release notes](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/tag/v0.90)
 
 ## Install and play
