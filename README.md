@@ -30,37 +30,37 @@ Change jobs and equip abilities from **Job** and **Ability** on the main field m
 
 Captured from v1.0 in PPSSPP. Select any screenshot to open the full image.
 
-| **Title screen** | **Battle with FFV Advance jobs** |
+| **Title screen** | **New Game jobs** |
 | --- | --- |
-| [![The title screen with Crystal Encore under the Final Fantasy logo.](screenshots/01-title.png)](screenshots/01-title.png) | [![A Samurai picks Zeninage in a party of Ranger, Samurai, Blue Mage and Summoner with 4-digit HP.](screenshots/02-battle-samurai-zeninage-4digit-hp.png)](screenshots/02-battle-samurai-zeninage-4digit-hp.png) |
+| [![The title screen with Crystal Encore under the Final Fantasy logo.](screenshots/01-title.png)](screenshots/01-title.png) | [![New Game job selection paged to Blue Mage, Berserker, Mystic Knight and Time Mage.](screenshots/02-new-game-jobs.png)](screenshots/02-new-game-jobs.png) |
 
-| **Bahamut** | **Ranger's bow** |
+| **Cornelia** | **Mount Gulg** |
 | --- | --- |
-| [![Bahamut casts Mega Flare over his sky background.](screenshots/03-summon-bahamut-megaflare.png)](screenshots/03-summon-bahamut-megaflare.png) | [![A Ranger's arrow flies toward a Goblin.](screenshots/04-ranger-bow-arrow.png)](screenshots/04-ranger-bow-arrow.png) |
+| [![The party inside the town of Cornelia.](screenshots/03-town-cornelia.png)](screenshots/03-town-cornelia.png) | [![The party on the rock path beside the lava in Mount Gulg.](screenshots/04-dungeon-mount-gulg.png)](screenshots/04-dungeon-mount-gulg.png) |
 
-| **Beastmaster's whip** | **Ninja's Throw** |
+| **Battle with FFV Advance jobs** | **Bahamut** |
 | --- | --- |
-| [![A Beastmaster's whip lash strikes a Goblin.](screenshots/05-beastmaster-whip-lash.png)](screenshots/05-beastmaster-whip-lash.png) | [![A Ninja throws a spinning Shuriken.](screenshots/06-ninja-throw-shuriken.png)](screenshots/06-ninja-throw-shuriken.png) |
+| [![A Samurai picks Zeninage in a party of Ranger, Samurai, Blue Mage and Summoner with 4-digit HP.](screenshots/05-battle-zeninage.png)](screenshots/05-battle-zeninage.png) | [![Bahamut casts Mega Flare over his sky background.](screenshots/06-summon-bahamut.png)](screenshots/06-summon-bahamut.png) |
 
-| **Statuses** | **Time Magic** |
+| **Ranger's bow** | **Ninja's Throw** |
 | --- | --- |
-| [![Float with Image doubles, a Mini Samurai and a Blue Mage turned into a frog.](screenshots/07-status-float-image-mini-frog.png)](screenshots/07-status-float-image-mini-frog.png) | [![A Time Magic clock ring forms over the foes.](screenshots/08-time-magic.png)](screenshots/08-time-magic.png) |
+| [![A Ranger's arrow flies toward a Goblin.](screenshots/07-ranger-bow.png)](screenshots/07-ranger-bow.png) | [![A Ninja throws a spinning Shuriken.](screenshots/08-ninja-shuriken.png)](screenshots/08-ninja-shuriken.png) |
 
-| **Combine** | **Main field menu** |
+| **Statuses** | **Main field menu** |
 | --- | --- |
-| [![A Combine shell bursts on the foes.](screenshots/09-combine.png)](screenshots/09-combine.png) | [![The main field menu with Job and Ability.](screenshots/10-field-menu-job-ability.png)](screenshots/10-field-menu-job-ability.png) |
+| [![Float with Image doubles, a Mini Samurai and a Blue Mage turned into a frog.](screenshots/09-statuses.png)](screenshots/09-statuses.png) | [![The main field menu with Job and Ability.](screenshots/10-field-menu.png)](screenshots/10-field-menu.png) |
 
 | **Jobs** | **Abilities** |
 | --- | --- |
-| [![The Job list with Berserker, Mystic Knight, Time Mage, Red Mage, Summoner, Ranger and Ninja.](screenshots/11-job-screen.png)](screenshots/11-job-screen.png) | [![The Ability screen lists learned abilities such as Cover, Two-Handed and Equip Shields.](screenshots/12-abilities.png)](screenshots/12-abilities.png) |
+| [![The Job list with Berserker, Mystic Knight, Time Mage, Red Mage, Summoner, Ranger and Ninja.](screenshots/11-jobs.png)](screenshots/11-jobs.png) | [![The Ability screen lists learned abilities such as Cover, Two-Handed and Equip Shields.](screenshots/12-abilities.png)](screenshots/12-abilities.png) |
 
-| **Status** | **Equipment** |
+| **Status** | **Weapon shop** |
 | --- | --- |
-| [![A level 62 Ranger's Status screen with 3214 HP.](screenshots/13-status-4digit-hp.png)](screenshots/13-status-4digit-hp.png) | [![Equipment shows the Silver Bow with the new bow icon.](screenshots/14-equipment-bow-icon.png)](screenshots/14-equipment-bow-icon.png) |
+| [![A level 62 Ranger's Status screen with 3214 HP.](screenshots/13-status.png)](screenshots/13-status.png) | [![The Crescent Lake weapon shop sells a Poison Rod, Dream Harp, Chain Whip, Orichalcum Dirk and Great Sword, each with its icon.](screenshots/14-weapon-shop.png)](screenshots/14-weapon-shop.png) |
 
-| **White Magic shop** | **Overworld** |
+| **Items** | **White Magic** |
 | --- | --- |
-| [![A White Magic shop sells Cure, Libra, Poisona, Silence and Protect.](screenshots/15-white-magic-shop.png)](screenshots/15-white-magic-shop.png) | [![The party on the overworld below Cornelia.](screenshots/16-overworld-cornelia.png)](screenshots/16-overworld-cornelia.png) |
+| [![The Items menu with Phoenix Down, Hi-Potion, Elixir, Goliath Tonic, Power Drink, Shuriken and more.](screenshots/15-items.png)](screenshots/15-items.png) | [![The field Magic menu of a White Mage with Cure, Cura, Raise, Esuna, Curaga and Arise.](screenshots/16-white-magic.png)](screenshots/16-white-magic.png) |
 
 ## Known limitations
 
