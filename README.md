@@ -76,119 +76,23 @@ The complete list is in `README_v1.0.txt` inside the ZIP.
 
 ## Screenshots
 
-All screenshots are from v1.0 in PPSSPP. Select any image to open it full size.
+A few highlights from v1.0. **[See all 48 screenshots in the gallery](GALLERY.md)**: towns, dungeons, menus, shops and 31 real fights across the game.
 
-### Exploring
-
-| **The title screen with Crystal Encore under the Final Fantasy logo** | **New Game job selection** |
+| [![New Game job selection](screenshots/02-new-game-jobs.png)](screenshots/02-new-game-jobs.png) | [![The party in Cornelia](screenshots/03-town-cornelia.png)](screenshots/03-town-cornelia.png) |
 | --- | --- |
-| [![The title screen with Crystal Encore under the Final Fantasy logo](screenshots/01-title.png)](screenshots/01-title.png) | [![New Game job selection](screenshots/02-new-game-jobs.png)](screenshots/02-new-game-jobs.png) |
+| New Game job selection | The party in Cornelia |
 
-| **The party in Cornelia** | **The party in Crescent Lake** |
+| [![The main field menu with Job and Ability](screenshots/07-field-menu.png)](screenshots/07-field-menu.png) | [![A Ranger fires at Zombies in the Marsh Cave](screenshots/19-ranger-bow.png)](screenshots/19-ranger-bow.png) |
 | --- | --- |
-| [![The party in Cornelia](screenshots/03-town-cornelia.png)](screenshots/03-town-cornelia.png) | [![The party in Crescent Lake](screenshots/04-town-crescent-lake.png)](screenshots/04-town-crescent-lake.png) |
+| The main field menu with Job and Ability | A Ranger fires at Zombies in the Marsh Cave |
 
-| **Mount Gulg, beside the lava** | **The Sunken Shrine** |
+| [![Bahamut, Mega Flare](screenshots/38-bahamut.png)](screenshots/38-bahamut.png) | [![Float, Mini and a frog against the Pirates](screenshots/45-statuses-float-mini-frog.png)](screenshots/45-statuses-float-mini-frog.png) |
 | --- | --- |
-| [![Mount Gulg, beside the lava](screenshots/05-dungeon-mount-gulg.png)](screenshots/05-dungeon-mount-gulg.png) | [![The Sunken Shrine](screenshots/06-dungeon-sunken-shrine.png)](screenshots/06-dungeon-sunken-shrine.png) |
+| Bahamut, Mega Flare | Float, Mini and a frog against the Pirates |
 
-### Menus and shops
-
-| **The main field menu with Job and Ability** | **The Job list** |
+| [![Oath calls the Flaremancer](screenshots/36-oath-flaremancer.png)](screenshots/36-oath-flaremancer.png) | [![Excalibur strikes Chaos](screenshots/48-boss-chaos.png)](screenshots/48-boss-chaos.png) |
 | --- | --- |
-| [![The main field menu with Job and Ability](screenshots/07-field-menu.png)](screenshots/07-field-menu.png) | [![The Job list](screenshots/08-jobs.png)](screenshots/08-jobs.png) |
-
-| **Equipping learned abilities** | **Status screen of a level 62 Ranger** |
-| --- | --- |
-| [![Equipping learned abilities](screenshots/09-abilities.png)](screenshots/09-abilities.png) | [![Status screen of a level 62 Ranger](screenshots/10-status-ranger.png)](screenshots/10-status-ranger.png) |
-
-| **Status screen of a level 48 Samurai with the Masamune** | **Equipment with the Silver Bow and the new bow icon** |
-| --- | --- |
-| [![Status screen of a level 48 Samurai with the Masamune](screenshots/11-status-samurai.png)](screenshots/11-status-samurai.png) | [![Equipment with the Silver Bow and the new bow icon](screenshots/12-equipment.png)](screenshots/12-equipment.png) |
-
-| **The Items menu with FFV Advance items** | **A White Mage field Magic menu** |
-| --- | --- |
-| [![The Items menu with FFV Advance items](screenshots/13-items.png)](screenshots/13-items.png) | [![A White Mage field Magic menu](screenshots/14-white-magic-menu.png)](screenshots/14-white-magic-menu.png) |
-
-| **A weapon shop with rods, harps, whips and their icons** | **An armor shop with FFV Advance gear** |
-| --- | --- |
-| [![A weapon shop with rods, harps, whips and their icons](screenshots/15-weapon-shop.png)](screenshots/15-weapon-shop.png) | [![An armor shop with FFV Advance gear](screenshots/16-armor-shop.png)](screenshots/16-armor-shop.png) |
-
-| **A White Magic shop selling FFV Advance spells** |   |
-| --- | --- |
-| [![A White Magic shop selling FFV Advance spells](screenshots/17-magic-shop.png)](screenshots/17-magic-shop.png) |   |
-
-### Jobs in battle
-
-| **A Samurai picks Zeninage on the plains near Cornelia** | **A Ranger fires at Zombies in the Marsh Cave** |
-| --- | --- |
-| [![A Samurai picks Zeninage on the plains near Cornelia](screenshots/18-samurai-zeninage.png)](screenshots/18-samurai-zeninage.png) | [![A Ranger fires at Zombies in the Marsh Cave](screenshots/19-ranger-bow.png)](screenshots/19-ranger-bow.png) |
-
-| **A Beastmaster whips a Gray Ooze** | **A Dragoon spears Cobras in the Cavern of Earth** |
-| --- | --- |
-| [![A Beastmaster whips a Gray Ooze](screenshots/20-beastmaster-whip.png)](screenshots/20-beastmaster-whip.png) | [![A Dragoon spears Cobras in the Cavern of Earth](screenshots/21-dragoon-spear.png)](screenshots/21-dragoon-spear.png) |
-
-| **Excalibur cuts Piscodemons** | **A Ninja throws a Shuriken at Ogres** |
-| --- | --- |
-| [![Excalibur cuts Piscodemons](screenshots/22-knight-sword.png)](screenshots/22-knight-sword.png) | [![A Ninja throws a Shuriken at Ogres](screenshots/23-ninja-throw.png)](screenshots/23-ninja-throw.png) |
-
-| **Open Fire on Hellhounds in Mount Gulg** | **A Chemist drinks in the Cavern of Ice** |
-| --- | --- |
-| [![Open Fire on Hellhounds in Mount Gulg](screenshots/24-cannoneer-open-fire.png)](screenshots/24-cannoneer-open-fire.png) | [![A Chemist drinks in the Cavern of Ice](screenshots/25-chemist-drink.png)](screenshots/25-chemist-drink.png) |
-
-| **Gaia in the Waterfall Cavern** | **Condemn counts down on a Minotaur Zombie** |
-| --- | --- |
-| [![Gaia in the Waterfall Cavern](screenshots/26-geomancer-gaia.png)](screenshots/26-geomancer-gaia.png) | [![Condemn counts down on a Minotaur Zombie](screenshots/27-oracle-condemn.png)](screenshots/27-oracle-condemn.png) |
-
-| **A Bard sings against Sharks** | **Bladeblitz hits every foe** |
-| --- | --- |
-| [![A Bard sings against Sharks](screenshots/28-bard-sing.png)](screenshots/28-bard-sing.png) | [![Bladeblitz hits every foe](screenshots/29-gladiator-bladeblitz.png)](screenshots/29-gladiator-bladeblitz.png) |
-
-| **Animals: the Unicorn gallops in** | **A Combine shell bursts on Ogre Chiefs** |
-| --- | --- |
-| [![Animals: the Unicorn gallops in](screenshots/30-beastmaster-unicorn.png)](screenshots/30-beastmaster-unicorn.png) | [![A Combine shell bursts on Ogre Chiefs](screenshots/31-cannoneer-combine.png)](screenshots/31-cannoneer-combine.png) |
-
-### Magic
-
-| **Firaga on Weretigers in the Mirage Tower** | **Time Magic on Earth Medusas** |
-| --- | --- |
-| [![Firaga on Weretigers in the Mirage Tower](screenshots/32-black-magic-firaga.png)](screenshots/32-black-magic-firaga.png) | [![Time Magic on Earth Medusas](screenshots/33-time-magic.png)](screenshots/33-time-magic.png) |
-
-| **Holy on Stone Golems in the Flying Fortress** | **Dark Flare on Cerberus in the Earthgift Shrine** |
-| --- | --- |
-| [![Holy on Stone Golems in the Flying Fortress](screenshots/34-white-magic-holy.png)](screenshots/34-white-magic-holy.png) | [![Dark Flare on Cerberus in the Earthgift Shrine](screenshots/35-dark-flare.png)](screenshots/35-dark-flare.png) |
-
-| **Oath calls the Flaremancer** | **Oath calls the Zombie Dragon** |
-| --- | --- |
-| [![Oath calls the Flaremancer](screenshots/36-oath-flaremancer.png)](screenshots/36-oath-flaremancer.png) | [![Oath calls the Zombie Dragon](screenshots/37-oath-zombie-dragon.png)](screenshots/37-oath-zombie-dragon.png) |
-
-### Summons
-
-| **Bahamut, Mega Flare** | **Leviathan, Tsunami** |
-| --- | --- |
-| [![Bahamut, Mega Flare](screenshots/38-bahamut.png)](screenshots/38-bahamut.png) | [![Leviathan, Tsunami](screenshots/39-leviathan.png)](screenshots/39-leviathan.png) |
-
-| **Ifrit, Hellfire** | **Phoenix, Flames of Rebirth** |
-| --- | --- |
-| [![Ifrit, Hellfire](screenshots/40-ifrit.png)](screenshots/40-ifrit.png) | [![Phoenix, Flames of Rebirth](screenshots/41-phoenix.png)](screenshots/41-phoenix.png) |
-
-| **Golem, Earthen Wall** | **Odin, Zantetsuken** |
-| --- | --- |
-| [![Golem, Earthen Wall](screenshots/42-golem.png)](screenshots/42-golem.png) | [![Odin, Zantetsuken](screenshots/43-odin.png)](screenshots/43-odin.png) |
-
-| **Shiva, Diamond Dust** |   |
-| --- | --- |
-| [![Shiva, Diamond Dust](screenshots/44-shiva.png)](screenshots/44-shiva.png) |   |
-
-### Statuses and bosses
-
-| **Float, Mini and a frog against the Pirates** | **Berserk, Old, Doom and a toad Astos** |
-| --- | --- |
-| [![Float, Mini and a frog against the Pirates](screenshots/45-statuses-float-mini-frog.png)](screenshots/45-statuses-float-mini-frog.png) | [![Berserk, Old, Doom and a toad Astos](screenshots/46-statuses-berserk-old-doom.png)](screenshots/46-statuses-berserk-old-doom.png) |
-
-| **Thundaga on Kraken** | **Excalibur strikes Chaos** |
-| --- | --- |
-| [![Thundaga on Kraken](screenshots/47-boss-kraken.png)](screenshots/47-boss-kraken.png) | [![Excalibur strikes Chaos](screenshots/48-boss-chaos.png)](screenshots/48-boss-chaos.png) |
+| Oath calls the Flaremancer | Excalibur strikes Chaos |
 
 ## Known limitations
 
