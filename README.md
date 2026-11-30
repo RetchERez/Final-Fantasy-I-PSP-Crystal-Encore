@@ -69,7 +69,7 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 - **Every job command**: Mix, Combine, Mimic, Dualcast, Spellblade, Jump, Throw, Steal, Dances, Sing, Animals, Predict, Condemn, Oath, Dark Arts and the rest
 - **The full catalog**: 114 weapons, 89 armor pieces and 61 items with FFV Advance stats, job rules and prices; Dual-Wield and weapon specials
 - **Statuses the FFV Advance way**: Mini sprites for every job, the frog, Float, Image, tints, outlines and the Doom countdown
-- **New art by Retch**: summon backgrounds, command effects, attacks for bows, whips, spears, rods, staves, flails, ninja knives, harps and bells, the thrown Shuriken, knight sword cuts, the Drink burst and the field frog
+- **New art, AI-generated under Retch's direction**: summon backgrounds, command effects, attacks for bows, whips, spears, rods, staves, flails, ninja knives, harps and bells, the thrown Shuriken, knight sword cuts, the Drink burst and the field frog
 - **Balanced**: bosses tuned for the expected level without grinding; Shinryu is the superboss, so plan on about level 99
 
 The complete list is in `README_v1.0.txt` inside the ZIP.
@@ -96,6 +96,7 @@ A few highlights from v1.0. **[See all 48 screenshots in the gallery](GALLERY.md
 
 ## Known limitations
 
+- FF1 monsters have no MP stat, so each monster gets a temporary MP pool at the start of every battle (battle level x 10, up to 999); it exists only so Osmose, Mystery Waltz, Lance and other MP drains and MP damage work as in FFV Advance, and Libra shows it; monster AI never reads or spends this MP, so monster behaviour and spellcasting are unchanged from FF1
 - FF1 has no ATB, back row, wind or water element, so those parts of FFV Advance can't apply
 - The Japanese menu labels for the new commands are placeholders
 
@@ -119,7 +120,7 @@ Open an [issue](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/
 
 ## Credits
 
-- Crystal Encore by Retch; all new art by Retch
+- Crystal Encore by Retch, AI-directed; all new art is AI-generated under Retch's direction
 - Special thanks to **Bakuma1997** for naming the mod
 
 *AI-Directed by Retch*
