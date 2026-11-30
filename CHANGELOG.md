@@ -35,12 +35,12 @@ The full release. Patched ISO CRC32 `FC77E211`.
 
 ### Presentation
 - Statuses shown the FFV Advance way: Mini sprites for every job, the frog, Float, Image, tints and outlines
-- New art by Retch for summons, command effects, bow, whip, spear, rod, staff, flail, ninja knife, harp and bell attacks, the thrown Shuriken, knight sword cuts, the Drink burst and the field frog
+- New art, AI-generated under Retch's direction, for summons, command effects, bow, whip, spear, rod, staff, flail, ninja knife, harp and bell attacks, the thrown Shuriken, knight sword cuts, the Drink burst and the field frog
 - "Crystal Encore" on the title screen
 - New effects play fitting sounds from FF1's own sound set
 - The victory screen shows the ABP earned and every ability gained; learning a Dark Art shows its message
 - Toad and Mini stay on after battle and show on the map and in the menu; Mini, Toad and Dispel can be cast from the field menu
-- Heal and drain numbers show on allies; monsters have MP, so Osmose and other MP drains work
+- Heal and drain numbers show on allies; monsters get a temporary MP pool at battle start (battle level x 10, up to 999; FF1 monsters have no MP stat) so Osmose and other MP drains work; monster AI never spends it
 - A hidden character can only Reveal; the menu portrait updates at once after a job change
 - Bahamut's relics are Flametongue, the Ice Shield and Titan's Gloves
 
