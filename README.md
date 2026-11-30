@@ -45,12 +45,12 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 | Game | Final Fantasy (USA) for PSP, FW3.03 disc |
 | Serial | `ULUS-10251` |
 | Clean ISO CRC32 | `A3D9CF51` ([Redump entry](https://redump.info/disc/2809)) |
-| Patched ISO CRC32 | `6C6D53B6` |
+| Patched ISO CRC32 | `FC77E211` |
 
 1. Download the [v1.0 ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.0/Final_Fantasy_I_Crystal_Encore_v1.0_USA_FW3.03_A3D9CF51.zip) and extract it
 2. Check that your ISO's CRC32 is `A3D9CF51`
 3. Apply `CrystalEncore_v1.0.bps` with a BPS patcher (for example [Floating IPS](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)) and save the result as a new ISO
-4. Check that the patched ISO's CRC32 is `6C6D53B6`; full hashes are in `CHECKSUMS.txt`
+4. Check that the patched ISO's CRC32 is `FC77E211`; full hashes are in `CHECKSUMS.txt`
 5. Play it in [PPSSPP](https://www.ppsspp.org/)
 
 ## Getting started
@@ -69,7 +69,7 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 - **Every job command**: Mix, Combine, Mimic, Dualcast, Spellblade, Jump, Throw, Steal, Dances, Sing, Animals, Predict, Condemn, Oath, Dark Arts and the rest
 - **The full catalog**: 114 weapons, 89 armor pieces and 61 items with FFV Advance stats, job rules and prices; Dual-Wield and weapon specials
 - **Statuses the FFV Advance way**: Mini sprites for every job, the frog, Float, Image, tints, outlines and the Doom countdown
-- **New art by Retch**: summon backgrounds, command effects, bow, whip and spear attacks, the thrown Shuriken, knight sword cuts and the Drink burst
+- **New art by Retch**: summon backgrounds, command effects, attacks for bows, whips, spears, rods, staves, flails, ninja knives, harps and bells, the thrown Shuriken, knight sword cuts, the Drink burst and the field frog
 - **Balanced**: bosses tuned for the expected level without grinding; Shinryu is the superboss, so plan on about level 99
 
 The complete list is in `README_v1.0.txt` inside the ZIP.
@@ -193,8 +193,6 @@ All screenshots are from v1.0 in PPSSPP. Select any image to open it full size.
 ## Known limitations
 
 - FF1 has no ATB, back row, wind or water element, so those parts of FFV Advance can't apply
-- After a job change, the menu portrait updates when the menu is reopened
-- Rod, staff, flail, ninja knife, harp and bell attacks use FF1's swings
 - The Japanese menu labels for the new commands are placeholders
 
 ## FAQ
