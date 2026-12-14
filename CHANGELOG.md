@@ -1,5 +1,40 @@
 # Changelog
 
+## v1.1 (2026-12-14)
+
+Patched ISO CRC32 `AED233D0`. Saves from v1.0 load in v1.1.
+
+### Real hardware
+- Fixed the crash at boot on PS Vita (error C1-2858-3 after the boot screen), which very likely hit real PSPs too: a data table sat at an odd address
+- Every automated test now also runs in an emulator held to PSP-1000 limits: 24 MB of memory, no unaligned memory access, PSP texture sizes; a test now fails on any CPU fault, and the main suites run again with unused memory filled with garbage and with file reads slowed to UMD speed, as on a real PSP
+- The game leaves more memory to the PSP's own sound and video modules: about 400 KB is free at the tightest moment (the opening movie) where the larger program had left about 50 KB, as measured in the emulator; the original game leaves about 800 KB
+- Removed four divide-trap instructions from the random rolls of the code this mod is built on; the original game uses none and the emulator does not implement them, so a real PSP could have stopped there
+- The build now refuses any instruction kind the original game's code never uses, apart from three ordinary ones
+- The Japanese battle fonts fit the PSP's 512-pixel texture limit
+
+### Back row
+- In the menu, open Formation and pick the same member twice to move them to the back row; do it again to bring them forward
+- A back-row member deals half physical damage and takes half, as in FFV Advance
+- Bows, whips, harps, bells, boomerangs, rods, flails and the other long-range weapons ignore rows; so do Jump and the Healing Staff and Power Staff, whose attack is a spell
+- The Long Reach ability lets any weapon hit at full power from the back row
+- Back-row members stand further back in battle and in the menu
+
+### Wind and water
+- Aero, Aera, Aeroga, Syldra, Hellwind, Gust, Wind Slash, Desert Storm and Hurricane are wind
+- Aqua Breath, Leviathan, the Water Scroll, Combine's Water shot, Tsunami, Big Wave, Waterfall and Deluge are water
+- The Air Knife, Wind Spear and Wind Slash strike with wind
+- Flying monsters are weak to wind; fire monsters, Marilith and Rubicante included, are weak to water
+- Sea monsters resist water; the Air Elemental, Tiamat and Barbariccia resist wind; monsters that resisted every element resist the two new ones as well
+- FF1's own eight elements are unchanged on every monster
+
+### Fixes
+- A New Game started after a Game Over kept the last party's learned Blue, White and Black spells and Dark Arts; they are cleared now
+- Zeninage did nothing to a foe whenever the weapon swing behind it missed; it now always lands, as in FFV Advance
+- Victory lines can show + and %: "Gained HP +10%!"
+- Japanese and Japanese Kana: New Game no longer hangs on a white screen; menu text breaks lines again instead of showing a stray letter; battle and victory numbers are back
+- Japanese and Japanese Kana: the new battle commands show their own names instead of placeholder text, and the ABP and ability lines on the victory screen are no longer blank; this mod's own text is in English
+- Some English menu help lines showed a stray 0 at a line break
+
 ## v1.0 (2026-11-29)
 
 The full release. Patched ISO CRC32 `FC77E211`.

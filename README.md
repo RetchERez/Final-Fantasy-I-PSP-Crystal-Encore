@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.0/Final_Fantasy_I_Crystal_Encore_v1.0_USA_FW3.03_A3D9CF51.zip"><b>Download v1.0</b></a>
+  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.1/Final_Fantasy_I_Crystal_Encore_v1.1_USA_FW3.03_A3D9CF51.zip"><b>Download v1.1</b></a>
   ·
-  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/tag/v1.0">Release notes</a>
+  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/tag/v1.1">Release notes</a>
   ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
@@ -45,12 +45,12 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 | Game | Final Fantasy (USA) for PSP, FW3.03 disc |
 | Serial | `ULUS-10251` |
 | Clean ISO CRC32 | `A3D9CF51` ([Redump entry](https://redump.info/disc/2809)) |
-| Patched ISO CRC32 | `FC77E211` |
+| Patched ISO CRC32 | `AED233D0` |
 
-1. Download the [v1.0 ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.0/Final_Fantasy_I_Crystal_Encore_v1.0_USA_FW3.03_A3D9CF51.zip) and extract it
+1. Download the [v1.1 ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.1/Final_Fantasy_I_Crystal_Encore_v1.1_USA_FW3.03_A3D9CF51.zip) and extract it
 2. Check that your ISO's CRC32 is `A3D9CF51`
-3. Apply `CrystalEncore_v1.0.bps` with a BPS patcher (for example [Floating IPS](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)) and save the result as a new ISO
-4. Check that the patched ISO's CRC32 is `FC77E211`; full hashes are in `CHECKSUMS.txt`
+3. Apply `CrystalEncore_v1.1.bps` with a BPS patcher (for example [Floating IPS](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)) and save the result as a new ISO
+4. Check that the patched ISO's CRC32 is `AED233D0`; full hashes are in `CHECKSUMS.txt`
 5. Play it in [PPSSPP](https://www.ppsspp.org/)
 
 ## Getting started
@@ -59,7 +59,8 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 - Select a character's portrait and use **L/R** to browse all 26 jobs; duplicates are allowed
 - In the field, open the menu and use **Job** and **Ability** to change jobs and equip learned abilities any time outside battle
 - Character EXP and job ABP are earned separately, and learned abilities stay learned when you change job
-- Use the in-game **Save** command; saves from earlier versions were not tested with v1.0, so start a new game
+- Use the in-game **Save** command; saves from v1.0 load in v1.1
+- In the menu, open **Formation** and pick the same member twice to move them to the back row or bring them forward
 
 ## Features
 
@@ -68,11 +69,12 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 - **All FFV Advance magic**: White, Black, Red, Time, Blue and Gaia, learned once for the whole party and sold by story stage, plus every summon
 - **Every job command**: Mix, Combine, Mimic, Dualcast, Spellblade, Jump, Throw, Steal, Dances, Sing, Animals, Predict, Condemn, Oath, Dark Arts and the rest
 - **The full catalog**: 114 weapons, 89 armor pieces and 61 items with FFV Advance stats, job rules and prices; Dual-Wield and weapon specials
+- **Back row, wind and water**: FFV Advance's row rule and the two elements FF1 lacks, with weaknesses and resistances on FF1's monsters
 - **Statuses the FFV Advance way**: Mini sprites for every job, the frog, Float, Image, tints, outlines and the Doom countdown
 - **New art, AI-generated under Retch's direction**: summon backgrounds, command effects, attacks for bows, whips, spears, rods, staves, flails, ninja knives, harps and bells, the thrown Shuriken, knight sword cuts, the Drink burst and the field frog
 - **Balanced**: bosses tuned for the expected level without grinding; Shinryu is the superboss, so plan on about level 99
 
-The complete list is in `README_v1.0.txt` inside the ZIP.
+The complete list is in `README_v1.1.txt` inside the ZIP.
 
 ## Screenshots
 
@@ -97,8 +99,8 @@ A few highlights from v1.0. **[See all 48 screenshots in the gallery](GALLERY.md
 ## Known limitations
 
 - FF1 monsters have no MP stat, so each monster gets a temporary MP pool at the start of every battle (battle level x 10, up to 999); it exists only so Osmose, Mystery Waltz, Lance and other MP drains and MP damage work as in FFV Advance, and Libra shows it; monster AI never reads or spends this MP, so monster behaviour and spellcasting are unchanged from FF1
-- FF1 has no ATB, back row, wind or water element, so those parts of FFV Advance can't apply
-- The Japanese menu labels for the new commands are placeholders
+- FF1 has no ATB, so turn order is FF1's and Haste and Slow change attacks per turn instead of speed
+- In Japanese and Japanese Kana, the names and messages this mod adds are in English
 
 ## FAQ
 
@@ -106,10 +108,10 @@ A few highlights from v1.0. **[See all 48 screenshots in the gallery](GALLERY.md
 The USA PSP release, `ULUS-10251`, with CRC32 `A3D9CF51`. Other regions and revisions won't work.
 
 **Does it run on a real PSP?**
-v1.0 was tested in PPSSPP. Real hardware was not tested.
+v1.0 crashed at boot on PS Vita, and very likely on PSPs. v1.1 fixes that fault, leaves more memory to the PSP's system modules, removes four trap instructions the original game never uses, and passes every test in an emulator held to PSP-1000 limits (memory size, aligned memory access, texture sizes, unused memory filled with garbage, UMD-speed file reads). It has not been confirmed on a real device yet, so reports are welcome.
 
 **Can I keep my old save?**
-Saves from the original game or earlier Crystal Encore versions were not tested with v1.0. Start a new game.
+Saves from v1.0 load in v1.1. Saves from the original game or from versions before v1.0 were not tested.
 
 **Is it hard?**
 Bosses are balanced for a party at the expected level without grinding. Chaos and the Fiends are real fights; Shinryu is meant for the very end.
