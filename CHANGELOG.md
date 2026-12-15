@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2 (2026-12-14)
+
+Patched ISO CRC32 `DF510686`. Saves from v1.0 and v1.1 load in v1.2.
+
+- Teleport can be cast from the menu, as FFV Advance allows: in Magic, a character who can cast Time Lv.3 (a Time Mage who learned Time Lv.3, or any job with Time Lv.3 or higher equipped) finds Teleport in the Lv.3 row; it costs 15 MP and takes the party out of the dungeon, as FF1's Exit did
+- It keeps FF1's Exit rules: it works in dungeons and towns, not on the world map, and not on the Soul of Chaos floors, where the original game refuses Exit too
+- Teleport in battle is unchanged
+
 ## v1.1 (2026-12-14)
 
 Patched ISO CRC32 `CFCB1345`. Saves from v1.0 load in v1.1.
