@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.1/Final_Fantasy_I_Crystal_Encore_v1.1_USA_FW3.03_A3D9CF51.zip"><b>Download v1.1</b></a>
+  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.2/Final_Fantasy_I_Crystal_Encore_v1.2_USA_FW3.03_A3D9CF51.zip"><b>Download v1.2</b></a>
   ·
-  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/tag/v1.1">Release notes</a>
+  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/tag/v1.2">Release notes</a>
   ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
@@ -45,12 +45,12 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 | Game | Final Fantasy (USA) for PSP, FW3.03 disc |
 | Serial | `ULUS-10251` |
 | Clean ISO CRC32 | `A3D9CF51` ([Redump entry](https://redump.info/disc/2809)) |
-| Patched ISO CRC32 | `CFCB1345` |
+| Patched ISO CRC32 | `DF510686` |
 
-1. Download the [v1.1 ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.1/Final_Fantasy_I_Crystal_Encore_v1.1_USA_FW3.03_A3D9CF51.zip) and extract it
+1. Download the [v1.2 ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.2/Final_Fantasy_I_Crystal_Encore_v1.2_USA_FW3.03_A3D9CF51.zip) and extract it
 2. Check that your ISO's CRC32 is `A3D9CF51`
-3. Apply `CrystalEncore_v1.1.bps` with a BPS patcher (for example [Floating IPS](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)) and save the result as a new ISO
-4. Check that the patched ISO's CRC32 is `CFCB1345`; full hashes are in `CHECKSUMS.txt`
+3. Apply `CrystalEncore_v1.2.bps` with a BPS patcher (for example [Floating IPS](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)) and save the result as a new ISO
+4. Check that the patched ISO's CRC32 is `DF510686`; full hashes are in `CHECKSUMS.txt`
 5. Play it in [PPSSPP](https://www.ppsspp.org/)
 
 ## Getting started
@@ -59,7 +59,7 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 - Select a character's portrait and use **L/R** to browse all 26 jobs; duplicates are allowed
 - In the field, open the menu and use **Job** and **Ability** to change jobs and equip learned abilities any time outside battle
 - Character EXP and job ABP are earned separately, and learned abilities stay learned when you change job
-- Use the in-game **Save** command; saves from v1.0 load in v1.1
+- Use the in-game **Save** command; saves from v1.0 and v1.1 load in v1.2
 - In the menu, open **Formation** and pick the same member twice to move them to the back row or bring them forward
 
 ## Features
@@ -74,7 +74,7 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 - **New art, AI-generated under Retch's direction**: summon backgrounds, command effects, attacks for bows, whips, spears, rods, staves, flails, ninja knives, harps and bells, the thrown Shuriken, knight sword cuts, the Drink burst and the field frog
 - **Balanced**: bosses tuned for the expected level without grinding; Shinryu is the superboss, so plan on about level 99
 
-The complete list is in `README_v1.1.txt` inside the ZIP.
+The complete list is in `README_v1.2.txt` inside the ZIP.
 
 ## Screenshots
 
@@ -112,7 +112,7 @@ The USA PSP release, `ULUS-10251`, with CRC32 `A3D9CF51`. Other regions and revi
 v1.0 crashed at boot on PS Vita, and very likely on PSPs. v1.1 fixes that fault, leaves more memory to the PSP's system modules, removes four trap instructions the original game never uses, and passes every test in an emulator held to PSP-1000 limits (memory size, aligned memory access, texture sizes, unused memory filled with garbage, UMD-speed file reads). It has not been confirmed on a real device yet, so reports are welcome.
 
 **Can I keep my old save?**
-Saves from v1.0 load in v1.1. Saves from the original game or from versions before v1.0 were not tested.
+Saves from v1.0 and v1.1 load in v1.2. Saves from the original game or from versions before v1.0 were not tested.
 
 **Is it hard?**
 Bosses are balanced for a party at the expected level without grinding. Chaos and the Fiends are real fights; Shinryu is meant for the very end.
