@@ -129,3 +129,7 @@ Open an [issue](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/
 *AI-Directed by Retch*
 
 Final Fantasy is a trademark of Square Enix. This is an unofficial fan patch, not affiliated with or endorsed by Square Enix, and it contains no game data.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
