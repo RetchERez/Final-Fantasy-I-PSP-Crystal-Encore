@@ -56,10 +56,10 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 ## Getting started
 
 - Choose **New Game** and confirm English on the Language screen
-- Select a character's portrait and use **L/R** to browse all 26 jobs; duplicates are allowed
+- Select a character's portrait and use **L/R** to browse all 26 jobs, duplicates allowed
 - In the field, open the menu and use **Job** and **Ability** to change jobs and equip learned abilities any time outside battle
 - Character EXP and job ABP are earned separately, and learned abilities stay learned when you change job
-- Use the in-game **Save** command; saves from v1.0, v1.1 and v1.2 load in v1.3
+- Use the in-game **Save** command, and saves from v1.0, v1.1 and v1.2 load in v1.3
 - In the menu, open **Formation** and pick the same member twice to move them to the back row or bring them forward
 
 ## Features
@@ -68,11 +68,11 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 - **FFV Advance battle math**: damage, hit and evade, criticals, elements, Two-Handed, magic and healing, with 4-digit HP up to 9999
 - **All FFV Advance magic**: White, Black, Red, Time, Blue and Gaia, learned once for the whole party and sold by story stage, plus every summon
 - **Every job command**: Mix, Combine, Mimic, Dualcast, Spellblade, Jump, Throw, Steal, Dances, Sing, Animals, Predict, Condemn, Oath, Dark Arts and the rest
-- **The full catalog**: 114 weapons, 89 armor pieces and 61 items with FFV Advance stats, job rules and prices; Dual-Wield and weapon specials
+- **The full catalog**: 114 weapons, 89 armor pieces and 61 items with FFV Advance stats, job rules and prices, plus Dual-Wield and weapon specials
 - **Back row, wind and water**: FFV Advance's row rule and the two elements FF1 lacks, with weaknesses and resistances on FF1's monsters
 - **Statuses the FFV Advance way**: Mini sprites for every job, the frog, Float, Image, tints, outlines and the Doom countdown
 - **New art, AI-generated under Retch's direction**: summon backgrounds, command effects, attacks for bows, whips, spears, rods, staves, flails, ninja knives, harps and bells, the thrown Shuriken, knight sword cuts, the Drink burst and the field frog
-- **Balanced**: bosses tuned for the expected level without grinding; Shinryu is the superboss, so plan on about level 99
+- **Balanced**: bosses tuned for the expected level without grinding, and Shinryu is the superboss, so plan on about level 99
 
 The complete list is in `README_v1.3.txt` inside the ZIP.
 
@@ -98,10 +98,12 @@ A few highlights from v1.0. **[See all 48 screenshots in the gallery](GALLERY.md
 
 ## Known limitations
 
-- FF1 monsters have no MP stat, so each monster gets a temporary MP pool at the start of every battle (battle level x 10, up to 999); it exists only so Osmose, Mystery Waltz, Lance and other MP drains and MP damage work as in FFV Advance, and Libra shows it; monster AI never reads or spends this MP, so monster behaviour and spellcasting are unchanged from FF1
+- FF1 monsters have no MP stat, so each monster gets a temporary MP pool at the start of every battle (battle level x 10, up to 999) only so Osmose, Mystery Waltz, Lance and other MP drains and MP damage work as in FFV Advance and Libra shows it
+- Monster AI never reads or spends this MP, so monster behaviour and spellcasting are unchanged from FF1
 - FF1 has no ATB, so turn order is FF1's and Haste and Slow change attacks per turn instead of speed
 - In Japanese and Japanese Kana, the names and messages this mod adds are in English
 - In Japanese and Japanese Kana, long English names can be cut short in the lists
+- In Japanese and Japanese Kana, the Camp command list is tight and the taller letters overlap
 
 ## FAQ
 
@@ -123,7 +125,7 @@ Open an [issue](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/
 
 ## Credits
 
-- Crystal Encore by Retch, AI-directed; all new art is AI-generated under Retch's direction
+- Crystal Encore by Retch, AI-directed, and all new art is AI-generated under Retch's direction
 - Special thanks to **Bakuma1997** for naming the mod
 
 *AI-Directed by Retch*
