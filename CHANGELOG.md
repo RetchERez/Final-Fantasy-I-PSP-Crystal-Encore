@@ -1,9 +1,22 @@
 # Changelog
 
-## v1.3 (2026-12-31)
+## v2.0 (2026-12-31)
 
-Patched ISO CRC32 `7CD53AA9`. Saves from v1.0, v1.1 and v1.2 load in v1.3.
+Patched ISO CRC32 `0336DFC5`. Saves from v1.0, v1.1 and v1.2 load in v2.0. v1.3 was never released, and its fixes are part of v2.0.
 
+### Japanese
+- Japanese and Japanese Kana show every name, description, menu line and battle line this mod adds in Japanese, written in kana in the style of the game's own text: jobs, abilities, commands, spells, items, weapons, armor, the Job and Ability screens and the victory lines. Before, they were in English
+- The Japanese fonts gained the kana and marks these names need
+- Camp Job and Ability screens use the same row spacing as the Camp menu, so Japanese text no longer overlaps there
+- Camp menu: the nine commands use the original game's row spacing again, so they no longer overlap in Japanese and Japanese Kana, and the windows below them moved down to make room
+
+### Battle
+- Haste and Slow also change turn order: a hasted member tends to act sooner in the round and a slowed one later, on top of the extra or lost attacks
+
+### Menus
+- The Status screen names the row (Front or Back)
+
+### Fixes
 - Fixed a crash when leaving Configuration > Controls after changing the confirm button ([issue 3](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/issues/3))
 
 ## v1.2 (2026-12-14)

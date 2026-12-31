@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.3/Final_Fantasy_I_Crystal_Encore_v1.3_USA_FW3.03_A3D9CF51.zip"><b>Download v1.3</b></a>
+  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v2.0/Final_Fantasy_I_Crystal_Encore_v2.0_USA_FW3.03_A3D9CF51.zip"><b>Download v2.0</b></a>
   ·
-  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/tag/v1.3">Release notes</a>
+  <a href="https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/tag/v2.0">Release notes</a>
   ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
@@ -45,12 +45,12 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 | Game | Final Fantasy (USA) for PSP, FW3.03 disc |
 | Serial | `ULUS-10251` |
 | Clean ISO CRC32 | `A3D9CF51` ([Redump entry](https://redump.info/disc/2809)) |
-| Patched ISO CRC32 | `7CD53AA9` |
+| Patched ISO CRC32 | `0336DFC5` |
 
-1. Download the [v1.3 ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v1.3/Final_Fantasy_I_Crystal_Encore_v1.3_USA_FW3.03_A3D9CF51.zip) and extract it
+1. Download the [v2.0 ZIP](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/releases/download/v2.0/Final_Fantasy_I_Crystal_Encore_v2.0_USA_FW3.03_A3D9CF51.zip) and extract it
 2. Check that your ISO's CRC32 is `A3D9CF51`
-3. Apply `CrystalEncore_v1.3.bps` with a BPS patcher (for example [Floating IPS](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)) and save the result as a new ISO
-4. Check that the patched ISO's CRC32 is `7CD53AA9`; full hashes are in `CHECKSUMS.txt`
+3. Apply `CrystalEncore_v2.0.bps` with a BPS patcher (for example [Floating IPS](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)) and save the result as a new ISO
+4. Check that the patched ISO's CRC32 is `0336DFC5`; full hashes are in `CHECKSUMS.txt`
 5. Play it in [PPSSPP](https://www.ppsspp.org/)
 
 ## Getting started
@@ -59,7 +59,7 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 - Select a character's portrait and use **L/R** to browse all 26 jobs, duplicates allowed
 - In the field, open the menu and use **Job** and **Ability** to change jobs and equip learned abilities any time outside battle
 - Character EXP and job ABP are earned separately, and learned abilities stay learned when you change job
-- Use the in-game **Save** command, and saves from v1.0, v1.1 and v1.2 load in v1.3
+- Use the in-game **Save** command, and saves from v1.0, v1.1 and v1.2 load in v2.0
 - In the menu, open **Formation** and pick the same member twice to move them to the back row or bring them forward
 
 ## Features
@@ -72,40 +72,45 @@ You need your own copy of the game. Crystal Encore is a patch; no game data is i
 - **Back row, wind and water**: FFV Advance's row rule and the two elements FF1 lacks, with weaknesses and resistances on FF1's monsters
 - **Statuses the FFV Advance way**: Mini sprites for every job, the frog, Float, Image, tints, outlines and the Doom countdown
 - **New art, AI-generated under Retch's direction**: summon backgrounds, command effects, attacks for bows, whips, spears, rods, staves, flails, ninja knives, harps and bells, the thrown Shuriken, knight sword cuts, the Drink burst and the field frog
+- **Japanese and Japanese Kana**: every job, ability, spell, item, menu line and battle line the mod adds is in Japanese, in the game's own kana style
 - **Balanced**: bosses tuned for the expected level without grinding, and Shinryu is the superboss, so plan on about level 99
 
-The complete list is in `README_v1.3.txt` inside the ZIP.
+The complete list is in `README_v2.0.txt` inside the ZIP.
 
 ## Screenshots
 
-A few highlights from v1.0. **[See all 48 screenshots in the gallery](GALLERY.md)**: towns, dungeons, menus, shops and 31 real fights across the game.
+<p align="center">
+  <img src="screenshots/crystal_encore_v2.0.gif" alt="Crystal Encore v2.0 in motion: the Job menu, battles and the Japanese Kana menus" width="480">
+</p>
+
+Highlights from v2.0. **[See all 53 screenshots in the gallery](GALLERY.md)**: towns, dungeons, menus, shops, 30 real fights and the Japanese menus.
 
 | [![New Game job selection](screenshots/02-new-game-jobs.png)](screenshots/02-new-game-jobs.png) | [![The party in Cornelia](screenshots/03-town-cornelia.png)](screenshots/03-town-cornelia.png) |
 | --- | --- |
 | New Game job selection | The party in Cornelia |
 
-| [![The main field menu with Job and Ability](screenshots/07-field-menu.png)](screenshots/07-field-menu.png) | [![A Ranger fires at Zombies in the Marsh Cave](screenshots/19-ranger-bow.png)](screenshots/19-ranger-bow.png) |
+| [![The Job list](screenshots/08-jobs.png)](screenshots/08-jobs.png) | [![Excalibur cuts Gargoyles](screenshots/22-knight-sword.png)](screenshots/22-knight-sword.png) |
 | --- | --- |
-| The main field menu with Job and Ability | A Ranger fires at Zombies in the Marsh Cave |
+| The Job list | Excalibur cuts Gargoyles |
 
-| [![Bahamut, Mega Flare](screenshots/38-bahamut.png)](screenshots/38-bahamut.png) | [![Float, Mini and a frog against the Pirates](screenshots/45-statuses-float-mini-frog.png)](screenshots/45-statuses-float-mini-frog.png) |
+| [![Bahamut, Mega Flare](screenshots/38-bahamut.png)](screenshots/38-bahamut.png) | [![Firaga on Vampires in the Mirage Tower](screenshots/32-black-magic-firaga.png)](screenshots/32-black-magic-firaga.png) |
 | --- | --- |
-| Bahamut, Mega Flare | Float, Mini and a frog against the Pirates |
+| Bahamut, Mega Flare | Firaga on Vampires in the Mirage Tower |
 
-| [![Oath calls the Flaremancer](screenshots/36-oath-flaremancer.png)](screenshots/36-oath-flaremancer.png) | [![Excalibur strikes Chaos](screenshots/48-boss-chaos.png)](screenshots/48-boss-chaos.png) |
+| [![The Items menu in Japanese Kana](screenshots/48-japanese-items.png)](screenshots/48-japanese-items.png) | [![Black Magic in battle with Japanese descriptions](screenshots/51-japanese-battle-magic.png)](screenshots/51-japanese-battle-magic.png) |
 | --- | --- |
-| Oath calls the Flaremancer | Excalibur strikes Chaos |
+| The Items menu in Japanese Kana | Black Magic in battle with Japanese descriptions |
 
 ## Known limitations
 
-- FF1 monsters have no MP stat, so each monster gets a temporary MP pool at the start of every battle (battle level x 10, up to 999) only so Osmose, Mystery Waltz, Lance and other MP drains and MP damage work as in FFV Advance and Libra shows it
-- Monster AI never reads or spends this MP, so monster behaviour and spellcasting are unchanged from FF1
-- FF1 has no ATB, so turn order is FF1's and Haste and Slow change attacks per turn instead of speed
-- In Japanese and Japanese Kana, the names and messages this mod adds are in English
-- In Japanese and Japanese Kana, long English names can be cut short in the lists
-- In Japanese and Japanese Kana, the Camp command list is tight and the taller letters overlap
+- FF1 has no ATB gauge, so battles still run in rounds, and Haste and Slow change both the number of attacks and when a member acts in the round
+- In Japanese and Japanese Kana, the few screens that use the large font leave out the descriptions of the mod's items, spells and equipment, while the menus show them in Japanese
+- In Japanese and Japanese Kana, a few of the longest names can be cut short in narrow lists
 
 ## FAQ
+
+**Do monsters have MP?**
+FF1 monsters have no MP stat, so each monster gets an MP pool at the start of every battle (battle level x 10, up to 999). It is there so Osmose, Mystery Waltz, Lance and other MP drains work as in FFV Advance and Libra can show it. Monster AI never reads or spends it, so monster behaviour and spellcasting are FF1's.
 
 **Which version of the game do I need?**
 The USA PSP release, `ULUS-10251`, with CRC32 `A3D9CF51`. Other regions and revisions won't work.
@@ -114,7 +119,7 @@ The USA PSP release, `ULUS-10251`, with CRC32 `A3D9CF51`. Other regions and revi
 v1.0 crashed at boot on PS Vita, and very likely on PSPs. v1.1 fixes that fault, leaves more memory to the PSP's system modules, removes four trap instructions the original game never uses, and passes every test in an emulator held to PSP-1000 limits (memory size, aligned memory access, texture sizes, unused memory filled with garbage, UMD-speed file reads). It has not been confirmed on a real device yet, so reports are welcome.
 
 **Can I keep my old save?**
-Saves from v1.0, v1.1 and v1.2 load in v1.3. Saves from the original game or from versions before v1.0 were not tested.
+Saves from v1.0, v1.1 and v1.2 load in v2.0. Saves from the original game or from versions before v1.0 were not tested.
 
 **Is it hard?**
 Bosses are balanced for a party at the expected level without grinding. Chaos and the Fiends are real fights; Shinryu is meant for the very end.
