@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.3 (2026-12-31)
+
+Patched ISO CRC32 `7CD53AA9`. Saves from v1.0, v1.1 and v1.2 load in v1.3.
+
+- Fixed a crash when leaving Configuration > Controls after changing the confirm button ([issue 3](https://github.com/RetchERez/Final-Fantasy-I-PSP-Crystal-Encore/issues/3))
+
 ## v1.2 (2026-12-14)
 
 Patched ISO CRC32 `DF510686`. Saves from v1.0 and v1.1 load in v1.2.
